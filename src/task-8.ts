@@ -13,6 +13,14 @@ async function fetchPosts(): Promise<Post[]> {
   return response.data;
 }
 
-fetchPosts().then(posts => {
-  console.log(posts[0].title);
-});
+fetchPosts()
+  .then(posts => {
+    if (posts.length > 0) {
+      console.log(posts[0].title);
+    } else {
+      console.log('No posts found');
+    }
+  })
+  .catch(error => {
+    console.error('Error fetching posts:', error.message);
+  });

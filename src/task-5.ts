@@ -10,10 +10,6 @@ function logStatus(status: Status): void {
   }
 }
 
-console.log(logStatus('loading'));
-console.log(logStatus('error'));
-console.log(logStatus('success'));
-
 logStatus('loading');
 logStatus('error');
 logStatus('success');
